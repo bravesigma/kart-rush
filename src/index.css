@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bungee", "Impact", "Arial Black", sans-serif;
+  --font-body: "Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #05060f;
+  overflow: hidden;
+  font-family: var(--font-body);
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+canvas {
+  display: block;
+  outline: none;
+}
+
+@keyframes pop {
+  0% { transform: scale(2.4); opacity: 0; }
+  20% { transform: scale(1); opacity: 1; }
+  75% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(0.85); opacity: 0; }
+}
+
+@keyframes toastIn {
+  0% { transform: translateY(16px) scale(0.7); opacity: 0; }
+  12% { transform: translateY(0) scale(1.12); opacity: 1; }
+  22% { transform: scale(1); }
+  82% { opacity: 1; }
+  100% { transform: translateY(-14px); opacity: 0; }
+}
+
+@keyframes speedlines {
+  from { transform: scale(1) rotate(0deg); opacity: 0.55; }
+  to { transform: scale(1.35) rotate(2deg); opacity: 0.85; }
+}
+
+@keyframes rainbow {
+  from { filter: hue-rotate(0deg); }
+  to { filter: hue-rotate(360deg); }
+}
+
+@keyframes wiggle {
+  0% { transform: translateY(-4px) rotate(-6deg); }
+  100% { transform: translateY(4px) rotate(6deg); }
+}
+
+@keyframes pulseItem {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.14); }
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  100% { opacity: 0.25; }
+}
+
+@keyframes riseIn {
+  from { transform: translateY(30px) scale(0.96); opacity: 0; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes grid {
+  from { background-position: 0 0; }
+  to { background-position: 0 70px; }
+}
+
+@keyframes road {
+  from { background-position: 0 0; }
+  to { background-position: 0 80px; }
+}
+
+@keyframes bob {
+  from { transform: translate(-50%, 0); }
+  to { transform: translate(-50%, -6px); }
+}
+
+@keyframes flicker {
+  from { transform: scaleY(0.75); }
+  to { transform: scaleY(1.2); }
+}
+
+@keyframes twinkle {
+  from { opacity: 0.5; }
+  to { opacity: 1; }
+}
+
+@keyframes tickerIn {
+  0% { transform: translateY(10px); opacity: 0; }
+  8% { transform: translateY(0); opacity: 1; }
+  88% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes inkIn {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes flashOut {
+  from { opacity: 0.85; }
+  to { opacity: 0; }
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
